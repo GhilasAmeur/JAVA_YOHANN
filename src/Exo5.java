@@ -4,21 +4,21 @@ public class Exo5 {
 
     public static void main(String[] args) {
 
-
+        boolean estPremier;
 
         for(int i = 2; i<=100; i++){
 
-            boolean nbr = true;
+           estPremier =true;
             for (int j = 2 ; j < i; j++ ){
 
               if( i%j == 0){
-                    nbr = false;
+                  estPremier = false;
                     break;
               }
             }
 
-            if(nbr){
-                System.out.println(i +"est premier");
+            if(estPremier){
+                System.out.println(i +" est premier");
             }
 
 
