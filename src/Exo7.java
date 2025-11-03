@@ -9,7 +9,7 @@ public class Exo7 {
         int nbrTentative = 5;
         System.out.println("nbr aleatoire "+ nbrAleatoire);
         System.out.println("Saisir un nombre entre 0 et 100");
-        
+
         while(nbrTentative != 0){
 
             Scanner scann = new Scanner(System.in);
@@ -26,6 +26,7 @@ public class Exo7 {
                 nbrTentative --;
             }
         }
+        System.out.println("Tu as perdu !!");
         System.out.println("Tu as perdu !!");
 
 
