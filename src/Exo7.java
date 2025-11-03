@@ -27,7 +27,7 @@ public class Exo7 {
             }
         }
         System.out.println("Tu as perdu !!");
-        System.out.println("Tu as perdu !!");
+      
 
 
     }
